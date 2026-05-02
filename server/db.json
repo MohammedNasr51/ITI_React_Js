@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "phone1",
+      "price": 1000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "laptop2",
+      "price": 10000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 2
+    },
+    {
+      "id": 3,
+      "name": "tablet3",
+      "price": 100000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 3
+    },
+    {
+      "id": 4,
+      "name": "phone4",
+      "price": 1000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "name": "laptop5",
+      "price": 10000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 2
+    },
+    {
+      "id": 6,
+      "name": "tablet6",
+      "price": 100000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 3
+    },
+    {
+      "id": 7,
+      "name": "phone7",
+      "price": 1000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 1
+    },
+    {
+      "id": 8,
+      "name": "laptop8",
+      "price": 10000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 2
+    },
+    {
+      "id": 9,
+      "name": "tablet9",
+      "price": 100000,
+      "count": 0,
+      "inCart": false,
+      "categoryId": 3
+    }
+  ]
+}
